@@ -1,0 +1,2 @@
+- Read @README.md for repo layout.
+- Use British English spelling and grammar.

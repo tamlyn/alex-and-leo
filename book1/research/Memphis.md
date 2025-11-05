@@ -1,0 +1,9 @@
+### About Memphis and the time of Ptolemy V:
+
+- **Memphis was Still Important:** Even though Alexandria was the capital of Ptolemaic Egypt, Memphis was still a hugely important city, second only to Alexandria. It had a long history as a capital and remained a major religious and production center.
+- **Coronation City:** Ptolemy V's coronation as Pharaoh actually took place in Memphis in 196 BC, according to ancient Egyptian rites. This was a big event, and the Rosetta Stone was created to commemorate this coronation.
+- **Religious Center:** Memphis was a very important religious city. It was home to the temple of Ptah, one of the most important gods in the Egyptian pantheon. The High Priest of Ptah in Memphis was a very powerful figure, sometimes even connected to the royal family.
+- **Apis Bull:** Memphis was also famous for the cult of the Apis bull. The Apis bull was considered a living god, and when it died, it was mummified and buried in a special cemetery at Saqqara, near Memphis. This is a very unique and intriguing aspect of ancient Egyptian religion that could be woven into your story.
+- **Craft Production:** Memphis was a center for making things! Craftsmen there produced terracottas, faience (glazed ceramic), and metal objects. Interestingly, they made things in both Egyptian and Greek styles, and sometimes a mix of both. This shows the blend of cultures in Ptolemaic Egypt.
+- **Ptolemaic Rule:** Ptolemy V was part of the Ptolemaic dynasty, which were Greeks who ruled Egypt after Alexander the Great. This is why Greek script was on the Rosetta Stone, alongside Egyptian scripts.
+- **Rebellions and Peace:** Ptolemy V became king as a child, and his early reign was troubled by rebellions and foreign invasions. Eventually, his forces managed to restore order. After this period of conflict, he made peace with a rival king, Antiochus III, and even married Antiochus's daughter, Cleopatra I, as part of the peace agreement.

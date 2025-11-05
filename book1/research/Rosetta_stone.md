@@ -1,0 +1,11 @@
+### About the Rosetta Stone:
+
+- **The Key to Hieroglyphs:** The Rosetta Stone was the key that unlocked the mystery of Egyptian hieroglyphs. For centuries, people couldn't understand hieroglyphs, but because the Stone had the same text written in three scripts – hieroglyphic, Demotic (a simpler Egyptian script), and ancient Greek – scholars could finally compare them and figure out how hieroglyphs worked. It was like having an ancient translation guide!
+- **Discovered by Soldiers:** It wasn't discovered by archaeologists or explorers, but by French soldiers in 1799. They were rebuilding a fort near a town called Rosetta (now el-Rashid) in the Nile Delta when they found it.
+- **Not a Complete Stone:** What we have today is actually just a fragment of a larger stone slab, or stele.
+- **A Royal Decree:** The text on the Rosetta Stone is a decree (an official order) issued in 196 BC by priests in Memphis on behalf of King Ptolemy V. It's like an ancient public announcement, praising the king for his good deeds and listing all the things he's done for the temples and the people.
+- **Praise for the Pharaoh:** The decree describes Ptolemy V as a kind and generous ruler who supported the temples, lowered taxes, and released prisoners. This gives you a sense of what kind of ruler Ptolemy V wanted to be seen as.
+- **Lost and Found:** After being discovered, the Rosetta Stone changed hands a couple of times due to wars between France and Britain. It ended up in British hands in 1801 and has been in the British Museum in London since 1802.
+- **"I've got it!":** It took over 20 years for scholars to fully decipher the hieroglyphs using the Rosetta Stone. A French scholar named Jean-François Champollion is famous for finally cracking the code. There's a legend that when he realized he'd done it, he ran to his brother's office shouting " _Je tiens mon affaire!_ " ("I've got it!") and then fainted from the excitement!
+- **Symbol of Many Things:** Over time, the Rosetta Stone has become a symbol of different ideas: for some, it represents colonial power struggles between France and England, for Egyptians it's a symbol of their cultural heritage, and more broadly it's a symbol for anything that helps decode mysteries.
+- **Made of Granodiorite:** The stone itself is made of a type of rock called granodiorite, which is quite dark in color.
