@@ -2,7 +2,7 @@
 
 Book 1 runs on the fixed timeline (see themes.md). The gate is anchored to the Rosetta Stone and opens at three eras of the stone's life: the museum today, Memphis in 196 BC, and Egypt in 1799. The gate pops in and out of existence, which is why the boys can't simply recite their way home — they have to stay close to the stone and survive until it wakes again. Leo's rock warms when it does.
 
-Passing through the gate imprints the languages of its anchor on the traveller: the boys arrive understanding and speaking Egyptian and Greek, because those are the scripts the stone carries. The gate knows no French — in 1799 it is Leo's own French that opens doors. (The boys are too busy fleeing to question it in chapter 2; the mystery is raised and answered with Nefert in chapter 3.)
+The boys can somehow understand and speak Egyptian — and, it turns out, Greek — from the moment they arrive. How is deliberately left unexplained for now: they notice it with Nefert in chapter 3 and get no answer. Whatever the mechanism, it does not hand them French; in 1799 it is Leo's own French that opens doors. (See the open question in series-arc.md.)
 
 Historical events follow the verified timeline in research/Napoleon_in_Egypt_1799.md. Invented characters and small events are allowed where the known facts leave room; nothing contradicts the record.
 
@@ -34,8 +34,8 @@ Historical events follow the verified timeline in research/Napoleon_in_Egypt_179
 
 - Nefert, a mason's daughter, hides them and grills them. She doesn't believe a word of their story, but she likes them.
 - The grilling cuts both ways, and this is where the truth finally lands: no phones, no airport, no England anyone has heard of — and a boy-king called Ptolemy on the throne. They haven't just crossed the sea; they've crossed two thousand years.
-- The language mystery surfaces here too: how do two foreign boys speak Egyptian? Alex works out that whatever pulled them through taught them the scripts on the stone — Egyptian and Greek, and nothing else.
-- She smuggles them home as "cousins from upriver" — into the house of Ptahmose himself: the mallet man is her father. At dinner he rants about the foreign demons who cracked his stele without recognising the cousins at his table; Nefert, sharper than her father, starts to suspect. Through her the boys (and the reader) live everyday Memphis: flatbread and dates, watered beer (to their delight and imagined maternal horror), chores, sleeping on the flat roof in the heat.
+- The language mystery surfaces here too: how do two foreign boys speak Egyptian — and, when Nefert tests them, Greek? Alex has no answer, and not having one frightens him. It stays an open mystery.
+- She smuggles them home as her friend Meri's cousins, in town for the festival with no room at Meri's — into the house of Ptahmose himself: the mallet man is her father. At dinner he rants about the foreign demons who cracked his stele without recognising the cousins at his table; Nefert, sharper than her father, starts to suspect. Through her the boys (and the reader) live everyday Memphis: flatbread and dates, watered beer (to their delight and imagined maternal horror), chores, sleeping on the flat roof in the heat.
 - Her father's workshop: copies of the decree being carved. Alex reads the fresh-cut signs aloud and learns from Nefert why one message needs three scripts — hieroglyphs for the gods, demotic for Egyptians, Greek for the rulers.
 - The market quarter: Leo, good with his hands and quick with people, hustles local kids at senet and trades a trinket from his pocket for street food. Nefert has to bail the boys out when a deal goes wrong.
 - Through market gossip the boys piece together the decree's story: taxes remitted, rebels pardoned, a boy-king praised by priests who hold the real power.

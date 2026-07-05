@@ -20,7 +20,7 @@ So they talked. It went badly.
 
 "A *district*." She said it the way you'd say it to a baby.
 
-"It's not in a district", said Alex. "It's in England which is in Britain which is..."
+"It's not in a district", said Alex. "It's in England. Which is in Britain, which is..."
 
 "It doesn't matter", said Leo. "We just need a phone." When Nefert still looked blank, he held his fist against his ear. "You talk into it, and people far away hear you?"
 
@@ -28,9 +28,9 @@ So they talked. It went badly.
 
 "...Sort of."
 
-"Or the guards", said Alex. "Someone official. If two kids are lost, there has to be somebody whose whole job—"
+"Or the guards", said Alex. "Someone official. If two kids are lost, there must be somebody whose job—"
 
-"The temple guards are the ones hunting you", said Nefert.
+"The guards are the ones hunting you", said Nefert.
 
 Oh. Right.
 
@@ -86,17 +86,21 @@ Alex's heart thudded. He tried something else — words he had never learned tha
 
 "And now Greek. Temple Greek. Who *are* you?"
 
-"Three writings", said Alex slowly. "The stone in the museum had three writings on it. Egyptian, two ways, and Greek. Whatever carried us here taught us the stone's languages on the way through."
+Alex opened his mouth to answer — and found he had nothing. Egyptian he had never learned. Greek he had never learned. He turned the piece over and over, and it fitted nowhere.
 
-"Mad", said Nefert again. "But interesting." She looked at them for a long moment, and then she sighed, exactly the way Mum sighed when Bramble came home wet. "You can't stay under a boat. You're my cousins. From upriver. *Far* upriver. You don't talk — your accents are a disgrace. You smile, and you eat what you're given."
+"I don't know", he said at last. And that frightened him more than the priests had.
+
+"Mad", said Nefert again. "But interesting." She looked at them for a long moment, and then she sighed, exactly the way Mum sighed when Bramble came home wet. "You can't stay under a boat. Half the river valley is in Memphis for the festival — nobody counts strange children in festival week. You're my friend Meri's cousins, from upriver. *Far* upriver. Meri's roof is already full of real relatives, so you're sleeping on ours. You don't talk — your accents are a disgrace. You smile, and you eat what you're given."
 
 "What if someone asks us—"
 
-"Cousins. Upriver. Smile."
+"Meri's cousins. Upriver. Smile."
 
 Nefert's house stood in a row of others near the temple wall: two rooms, a courtyard with a clay oven, and a staircase up the outside to the roof. Her mother took one look at the two extra children and said, "Nefert." Just her name — exactly the way Mum said "*Alex*" when he already knew what he'd done.
 
-But she fed them.
+"They're Meri's cousins", said Nefert. "Here for the festival. Meri's roof is full."
+
+Her mother's eyebrows said she believed roughly half of that. But she fed them.
 
 They ate in the courtyard as the sky went pink: flatbread hot from the oven wall, dates, onions, dried fish — and beer. Actual beer, watered down, in clay cups, handed to children as if that were completely normal. Leo drank his gleefully, though Alex thought it tasted bitter and unpleasant.
 
@@ -112,7 +116,9 @@ Alex knew those forearms. He had last seen them swinging a mallet at his head.
 
 "Bad day?" said Nefert's mother.
 
-"Cracked", said Ptahmose, to his bread. "The great stele. A season's carving — the priests' own decree — cracked right through the sacred writing." His fist closed slowly. "Two foreign demons broke into the yard. Little ones. The temple is turning the city over for them."
+"Cracked", said Ptahmose, to his bread. "The great stele. A season's carving — the priests' own decree — cracked right through the sacred writing." His fist closed slowly. "Two foreign demons broke into the yard. The temple is turning the city over to find them."
+
+*Stele.* Alex knew the word from a hundred museum labels: a tall slab of stone with writing carved into it. And he knew this particular stele very well. He had ducked behind it that morning.
 
 "They'll be caught."
 
@@ -122,11 +128,11 @@ Alex concentrated very hard on his flatbread.
 
 "Whose are these?"
 
-"Cousins", said Nefert. "From upriver."
+"Meri's cousins", said Nefert. "Here for the festival."
 
-"Mm." The eyes stayed on Alex a moment longer.
+"Mm." The eyes stayed fixed on Alex.
 
-Pepi chose that exact moment to hurl himself at his father's knee, fist outstretched. "LOOK. A moon."
+Pepi chose that moment to hurl himself at his father's knee, fist outstretched. "LOOK. A moon."
 
 Ptahmose took the marble between two enormous fingers and held it to the lamp, and by the time he had turned it over twice and handed the moon carefully back, he had forgotten the cousins entirely.
 

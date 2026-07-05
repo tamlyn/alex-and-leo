@@ -97,6 +97,7 @@ Alex (10), Leo (almost 8), Bramble the cocker spaniel, Mum and Dad, the Engineer
 ## Open questions
 
 - Series title and final book titles.
+- How do travellers understand local languages? Left unexplained in book 1 (the boys notice they're speaking Egyptian and Greek and get no answer). Any future explanation must also work at Olduvai (book 2: no writing, no shared language) and must not hand them French in 1799 — Leo's own French has to stay useful.
 - Mum and Dad's names and jobs.
 - The Engineer's name and true form.
 - Where exactly Book 5 sits geographically (launch crowd in Florida vs mission control vs a London living room).

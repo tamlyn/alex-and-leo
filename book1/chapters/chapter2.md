@@ -102,7 +102,7 @@ Leo dug the rock out of his pocket. "It's cold", he said. "Cold as a dead fish. 
 
 A man filled the doorway. He was built like a door himself, grey with stone dust, with forearms like Christmas hams, and in one fist he held a wooden mallet the size of Leo's head. For a big man he crossed the yard horribly fast.
 
-The boys scrambled behind the stele. The mallet swung. They ducked—
+The boys scrambled behind the slab. The mallet swung. They ducked—
 
 *CRACK.*
 
@@ -110,7 +110,7 @@ It wasn't a loud sound. That was the horrible thing. Just a short, sharp, final 
 
 Everything went still. The mason stared at the stele. The boys stared at the stele. Even the flies seemed to stop.
 
-"You cracked it", whispered Leo.
+"You broke it", whispered Leo.
 
 The mason's mouth opened and closed. Then his face turned a colour Leo had only ever seen on Dad, the time Leo resurfaced the bathroom floor with superglue.
 
