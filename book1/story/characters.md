@@ -56,9 +56,9 @@
 ### Nefert
 
 - Egyptian girl, about nine
-- Daughter of a stonemason working in the temple precinct of Ptah — she has the run of the workshops and knows every alley of the market quarter
+- Daughter of Ptahmose, the mason whose mallet cracked the stele — she has the run of the workshops and knows every alley of the market quarter. She smuggles the boys into the mallet man's own house without knowing (at first) what they did there
 - Quick, bossy, streetwise; utterly unimpressed by the boys' strange clothes and stranger story
-- Has an annoying little sibling of her own, which is why she takes pity on Alex and Leo
+- Has an annoying little brother, Pepi (four), which is why she takes pity on Alex and Leo. Pepi adores Leo, who gives him a glass marble ("a moon")
 - Story function: shelters the boys, shows the reader everyday life in Memphis (food, work, play, the festival), and gets them back to the stele. Her disbelieving questions are what finally force the boys to realise *when* they are — and to notice they're speaking Egyptian
 - She scratches a doodle of the two boys and their dog on an offcut slab in her father's workshop — the very carving the boys joked about in the British Museum in chapter 1
 
@@ -77,8 +77,9 @@
 
 ### Ptahmose (invented)
 
-- A mason carving copies of the decree stele
+- Nefert's father: a mason carving copies of the decree stele
 - Catches the boys hiding in the workshop and swings a mallet at them; the blow misses and cracks the stele
+- Unknowingly shelters the "demons" he's sworn to see caught: Nefert passes the boys off as cousins from upriver at his own table. He half-notices Alex; Pepi's marble saves them
 - The cracked stone is rejected by the priests and carted north as second-grade goods — which is how it ends up in the Nile Delta for the French to find. The boys' accident put the stone on its path to the museum.
 
 ## Egypt, 1799
