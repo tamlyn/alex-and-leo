@@ -2,7 +2,7 @@
 
 ## Setting
 
-Alex and Leo are brothers who live in modern day London with their mum and dad and their dog, Bramble. Book 1 takes them to Memphis in 196 BC, at the time of the Memphis decree, and to the Nile Delta in July 1799, as Napoleon's soldiers uncover the Rosetta Stone.
+Alex and Leo are brothers who live in modern day London with their mum and dad and their dog, Bramble. Book 1 takes them to Memphis in 196 BC, at the time of the Memphis decree, and to Egypt in 1799 — Fort Julien near Rosetta as Napoleon's soldiers uncover the stone, then up the Nile to the Institut d'Égypte in Cairo.
 
 ## Style
 
@@ -14,7 +14,7 @@ Book 1 runs on a single fixed timeline: the block universe of David Lewis's "The
 
 - You cannot change the past. Everything the boys do in the past was always part of history.
 - You can still *act* in the past — and your actions matter, because they are the very events history records.
-- Attempts to change or protect history are self-defeating or self-fulfilling: the boys' accident with the stele is what sends the stone towards Rosetta; the plot they panic about was never going to succeed.
+- Attempts to change or protect history are self-defeating or self-fulfilling: the boys' accident with the stele is what sends the stone towards Rosetta; the spy they try to expose was never a threat. History needs no protecting.
 
 How it shows on the page (evidence beats, in escalating order):
 
@@ -31,7 +31,7 @@ Seed for the series: the glitches (déjà vu, small impossibilities) that preced
 - Ptolemaic Egypt: Memphis, the temple of Ptah, the Apis Bull, a boy-king ruled through regents
 - How the Rosetta Stone works: one decree, three scripts, and why that unlocked hieroglyphs
 - Everyday life in ancient Memphis through Nefert: food, work, market, festival
-- Napoleon's expedition: the savants, the discovery at Fort Julien, how the stone reached Britain by treaty in 1801
+- Napoleon's expedition: the discovery at Fort Julien, the Ottoman landing at Aboukir, the savants and the Institut d'Égypte, Napoleon's own inspection of the stone, and how it reached Britain by treaty in 1801
 - Teased at the end: it took another twenty years and Champollion to crack the code
 
 ## The eternal human condition
@@ -42,7 +42,7 @@ Seed for the series: the glitches (déjà vu, small impossibilities) that preced
 
 ## Themes
 
-- Historical fiction, but historical events are depicted accurately; invented characters and beats are flagged in the character notes
+- Historical fiction: real events are depicted accurately, and licence is allowed only where the known facts leave room. Invented characters and beats are flagged in the character notes
 - Action, mystery, adventure
 - Philosophy of time (see above)
 - A dog keeps appearing in their adventures, just like their own dog. But is it really?

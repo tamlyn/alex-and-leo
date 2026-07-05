@@ -1,6 +1,10 @@
 # Story arc
 
-Book 1 runs on the fixed timeline (see themes.md). The gate is anchored to the Rosetta Stone and opens at three points along the stone's life: the museum today, Memphis in 196 BC, and Rosetta in 1799. The gate pops in and out of existence, which is why the boys can't simply recite their way home — they have to survive until it wakes again. Leo's rock warms when it does.
+Book 1 runs on the fixed timeline (see themes.md). The gate is anchored to the Rosetta Stone and opens at three eras of the stone's life: the museum today, Memphis in 196 BC, and Egypt in 1799. The gate pops in and out of existence, which is why the boys can't simply recite their way home — they have to stay close to the stone and survive until it wakes again. Leo's rock warms when it does.
+
+Passing through the gate imprints the languages of its anchor on the traveller: the boys arrive understanding and speaking Egyptian and Greek, because those are the scripts the stone carries. The gate knows no French — in 1799 it is Leo's own French that opens doors. (The boys are too busy fleeing to question it in chapter 2; the mystery is raised and answered with Nefert in chapter 3.)
+
+Historical events follow the verified timeline in research/Napoleon_in_Egypt_1799.md. Invented characters and small events are allowed where the known facts leave room; nothing contradicts the record.
 
 ### 1. The British Museum — the journey begins
 
@@ -8,7 +12,8 @@ Book 1 runs on the fixed timeline (see themes.md). The gate is anchored to the R
 - There's brotherly bickering and competition between them.
 - They enjoy the Roman relics, the weapons and armour and coins, but they are a bit weirded out by the Egyptian mummies.
 - While looking at a gold coin of Ptolemy V, Leo finds that the rock in his pocket has become hot.
-- On a stone slab they spot an ancient carving of two boys and a small black dog. They joke that it looks like them and Bramble. (Pay-off in section 3.)
+- On a stone slab they spot an ancient carving of two boys and a small black dog. They joke that it looks like them and Bramble. (Pay-off in section 4.)
+- Beside the slab, a photograph of the Step Pyramid at Saqqara overlooking the ruins of Memphis; Alex copies it into his notebook. (Pay-off in section 2: it's how he works out where they are.)
 - At the Rosetta Stone, Alex realises he can read the inscription with perfect clarity — the meanings simply appear, unlike English writing.
 - The inscription is mostly dry legal decree. But Alex spots a hidden message encoded in the characters, spaced by the Fibonacci sequence.
 - When he speaks the words aloud, the lights glitch and the boys are pulled back in time.
@@ -16,44 +21,61 @@ Book 1 runs on the fixed timeline (see themes.md). The gate is anchored to the R
 ### 2. Memphis, 196 BC — the Apis Bull
 
 - At first it isn't clear what has happened. The boys think they've fallen into the museum's basement.
-- Leo looks out of a window and sees the step pyramid of Saqqara on the horizon: they're in Egypt. In fact they are in Memphis, in the temple precinct of Ptah, during the reign of the boy-king Ptolemy V.
+- Leo looks out of a window and sees a stepped pyramid on the horizon; Alex matches it to the sketch in his notebook: Saqqara — they're in Egypt. In fact they are in Memphis, in the temple precinct of Ptah, during the reign of the boy-king Ptolemy V.
+- Crucially, the boys assume it is *modern* Egypt — Leo's plan is to find a phone or the airport. The clues (no roads, no wires, everyone in costume) are noticed but rationalised away. The reader works out the truth ahead of them.
 - They hear lowing and find the sacred Apis Bull, garlanded and waiting to be paraded through the streets for a festival.
 - They walk up to it — and are caught by priests, who take them for blasphemers. A chase ensues.
-- They stumble into a masons' workshop and find the Rosetta Stone: complete, freshly carved, one of several copies of the decree.
+- They stumble into a masons' workshop and find the Rosetta Stone: complete, freshly carved, one of several copies of the decree. Leo concludes it's a souvenir factory ("very heavy souvenirs"); only Alex notices the copies are more complete than the museum's "original".
 - Alex tries to trigger the magic again. Nothing happens — Leo's rock is stone cold.
 - Ptahmose the mason catches them. He swings a mallet at them; they duck behind the stele and the blow cracks it.
-- They flee into the festival crowds and get lost in the market, where they hide beneath a cart — and meet Nefert.
+- They flee into the crowds and get lost in the market, where they hide beneath a cart — and meet Nefert.
 
 ### 3. Nefert's Memphis
 
 - Nefert, a mason's daughter, hides them and grills them. She doesn't believe a word of their story, but she likes them.
-- Through her the boys (and the reader) see everyday Memphis: food, chores, the market quarter, festival preparations. Kids are kids in any century.
-- At the festival they glimpse Ptolemy V himself: a boy their age, stiff with ceremony, watched by regents. Alex catches his eye and recognises the look — someone expected to have it all together.
-- Back at the workshop, trouble: the cracked stele has been rejected by the priests. It will be carted north as second-grade stone. The boys are horrified — they've damaged the most famous object in the museum — until Alex works it out: that's *how* the stone ends up in the Delta for the French to find. They didn't break history; they made it.
-- Bored while they hide, Nefert scratches a doodle of the two strange boys and a black dog on an offcut slab. The boys don't see her do it.
-- A black dog appears in the market — the spitting image of Bramble — and causes chaos at exactly the right moment.
-- Leo's rock grows hot as the stele is loaded for transport. The gate is waking, and it's leaving with the stone. They chase the cart, recite the words — and jump.
+- The grilling cuts both ways, and this is where the truth finally lands: no phones, no airport, no England anyone has heard of — and a boy-king called Ptolemy on the throne. They haven't just crossed the sea; they've crossed two thousand years.
+- The language mystery surfaces here too: how do two foreign boys speak Egyptian? Alex works out that whatever pulled them through taught them the scripts on the stone — Egyptian and Greek, and nothing else.
+- She smuggles them home as "cousins from upriver". Through her the boys (and the reader) live everyday Memphis: flatbread and dates, watered beer (to their delight and imagined maternal horror), chores, sleeping on the flat roof in the heat.
+- Her father's workshop: copies of the decree being carved. Alex reads the fresh-cut signs aloud and learns from Nefert why one message needs three scripts — hieroglyphs for the gods, demotic for Egyptians, Greek for the rulers.
+- The market quarter: Leo, good with his hands and quick with people, hustles local kids at senet and trades a trinket from his pocket for street food. Nefert has to bail the boys out when a deal goes wrong.
+- Through market gossip the boys piece together the decree's story: taxes remitted, rebels pardoned, a boy-king praised by priests who hold the real power.
+- Word spreads that priests are still searching for two foreign blasphemers. The boys need to get back to the stele — but the workshop is watched.
 
-### 4. Rosetta, 1799 — the stone found again
+### 4. The Festival of the Apis
 
-- The boys land in French-occupied Egypt, July 1799, amid demolition works at Fort Julien near Rosetta — just as Lieutenant Bouchard's men uncover a cracked granodiorite stele in an old wall.
-- Leo speaks fluent French and they blend in as camp children among the savants.
-- They meet Napoleon, in the Delta after the Battle of Aboukir (timing to verify), and bond with him over their mutual love of Corsica.
-- Among the savants' collected antiquities they spot a small slab: a doodle of two boys and a dog. Nefert's carving, two thousand years on — and the same slab they'll joke about in the museum.
-- They overhear British agents plotting to steal the stone. If history changes, the stone might never reach the British Museum — could they be trapped in the past forever?
-- The boys try to protect history. Their interference is comically unnecessary: the plot unravels on its own, and history was never in danger. (The reader learns the truth with them: the stone goes to Britain in 1801 by treaty, not theft.)
+- Festival day. The Apis Bull is paraded through packed streets; music, incense, the whole city out.
+- Nefert uses the procession as cover to get the boys back towards the workshop.
+- They glimpse Ptolemy V himself: a boy their age, stiff with ceremony, hemmed in by regents and priests. Alex catches his eye and recognises the look — someone expected to have it all together.
+- A priest from the temple spots the boys in the crowd. Tense pursuit through the festival.
+- At the workshop, trouble: the cracked stele has been rejected by the priests and is being carted north as second-grade stone. The boys are horrified — they've damaged the most famous object in the museum — until Alex works it out: that's *how* the stone ends up in the Delta for the French to find. They didn't break history; they made it.
+- While they hide and wait, Nefert scratches a doodle of the two strange boys and a black dog on an offcut slab. The boys don't see her do it.
+- A black dog appears in the crowd — the spitting image of Bramble — and causes chaos at exactly the right moment, tangling the pursuing priest in a fruit stall.
+- Leo's rock grows hot as the stele is loaded for transport. The gate is waking, and it's leaving with the stone. Hurried goodbye to Nefert; they chase the cart, recite the words — and jump.
 
-### 5. The final escape — and the dog returns
+### 5. Rosetta, 1799 — the stone found again
 
-- A skirmish erupts around the fort between French forces and British-backed raiders.
-- The black dog appears again, just as in Memphis, and in the commotion a musket ball grazes her front paw.
-- The boys reach the stone; Leo's rock burns hot. They recite the inscription once more.
-- As the words leave their mouths, the world blurs, and they are pulled back to the present.
+- The boys land in French-occupied Egypt in mid-July 1799, amid demolition works at Fort Julien near Rosetta — just as Lieutenant Bouchard's men uncover a cracked granodiorite stele in an old wall.
+- Leo's fluent French (Dad is half French, born in Corsica) lets them blend in as camp children; the garrison half-adopts them.
+- The fort is being strengthened for a reason: an Ottoman army, carried and supported by British warships under Sir Sidney Smith, has landed at Aboukir Bay, forty kilometres west. Cannon fire on the wind, dispatch riders, a garrison expecting attack any day. (All historical.)
+- Smaller-scale intrigue: a lone British agent ashore — gathering intelligence for Smith's squadron — takes an interest in the fort and the curious stone the French are so excited about. (Invented, but consistent with Smith's real intelligence work along the coast.) The boys spot him and panic: if the stone is stolen now, it never reaches the British Museum, and they are trapped.
+- Their attempt to expose him goes comically wrong; the agent slips away into the night with nothing but sketches. History was never in danger — one spy cannot carry off three quarters of a tonne of granodiorite.
+- That night, with the fort on invasion alert, a jumpy sentry fires at a shape moving by the wall. A yelp: the black dog again, grazed on the front paw. The boys nurse her; by morning she has vanished.
+- News arrives: Bonaparte has smashed the Turks at Aboukir. The fort erupts in relief and celebration.
+- The stone is to be shipped to the savants in Cairo — and Leo's rock stays cold. The gate sleeps. They must follow the stone.
 
-### 6. Back in the present — but something has changed
+### 6. Cairo — the Institut d'Égypte
+
+- The boys travel up the Nile with Bouchard, who escorts the stone to Cairo (historical). Weeks pass; river life, and the savants' Egypt: scholars measuring temples, sketching birds, arguing about everything.
+- At the Institut d'Égypte the stone is the sensation of the season. The savants crowd it, planning ink impressions, confidently predicting they'll crack hieroglyphs within the year. Alex, who can *read* it, has to bite his tongue — the boys know it will take Champollion over twenty years.
+- Among the savants' collected antiquities the boys freeze: a small slab bearing a doodle of two boys and a dog. Nefert's carving, two thousand years on — the very slab they'll joke about in the museum.
+- Napoleon himself comes to inspect the stone before his departure — newly thirty, brilliant, vain, in a hurry (historical: he examined it in mid-August 1799, days before secretly sailing for France). Leo's French and Dad's Corsican birthplace win him over; they talk about Corsica while Alex tries not to say any of the things he knows.
+- Dramatic irony, all true: the boys know Napoleon is about to abandon this army in secret; they know the stone ends up in London, not Paris; they know the savants' race to decipher it is already lost. They say nothing — and learn that history needs no protecting.
+- Leo's rock burns hot: the gate is waking on the stone. In a quiet moment after the inspection, they recite the inscription once more — and the world blurs.
+
+### 7. Back in the present — but something has changed
 
 - They are standing exactly where they were in the British Museum, as if no time had passed.
 - On the way home they try to explain to their mum what happened. She is not convinced.
-- At home they are warmly greeted by Bramble — who is limping slightly. A fresh graze on her front paw, exactly where the musket ball caught the dog in Egypt.
+- At home they are warmly greeted by Bramble — who is limping slightly. A fresh graze on her front paw, exactly where the sentry's musket ball caught the dog at Fort Julien.
 - The brothers look at each other. Neither says anything.
 - Final beat: Leo's rock, cold since Egypt, goes warm for just a second. Somewhere, another gate is waking. (Hook for book 2.)

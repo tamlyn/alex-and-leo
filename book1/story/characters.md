@@ -59,7 +59,7 @@
 - Daughter of a stonemason working in the temple precinct of Ptah — she has the run of the workshops and knows every alley of the market quarter
 - Quick, bossy, streetwise; utterly unimpressed by the boys' strange clothes and stranger story
 - Has an annoying little sibling of her own, which is why she takes pity on Alex and Leo
-- Story function: shelters the boys, shows the reader everyday life in Memphis (food, work, play, the festival), and gets them back to the stele
+- Story function: shelters the boys, shows the reader everyday life in Memphis (food, work, play, the festival), and gets them back to the stele. Her disbelieving questions are what finally force the boys to realise *when* they are — and to notice they're speaking Egyptian
 - She scratches a doodle of the two boys and their dog on an offcut slab in her father's workshop — the very carving the boys joked about in the British Museum in chapter 1
 
 ### Ptolemy V Epiphanes
@@ -85,21 +85,30 @@
 
 ### Napoleon Bonaparte
 
-- Twenty-nine, commanding the French expedition; in the Delta in late July 1799 after the Battle of Aboukir (timing to verify)
-- Bonds with the boys over their mutual love of Corsica — Leo's fluent French makes the meeting possible
-- Depict accurately: brilliant, vain, genuinely fascinated by Egypt and his savants
+- Commander of the French expedition; turns thirty in Cairo on 15 August 1799
+- Historically verified: he inspected the stone at the Institut d'Égypte in mid-August 1799, days before secretly sailing for France on 23 August. This is where the boys meet him — see research/Napoleon_in_Egypt_1799.md
+- Bonds with the boys over Corsica (Dad was born there); Leo's fluent French makes the meeting possible
+- Depict accurately: brilliant, vain, genuinely fascinated by Egypt and his savants — and about to abandon his army in secret
 
 ### Lieutenant Pierre-François Bouchard
 
 - Real historical figure: the engineer officer who recognised the stone's importance during works at Fort Julien, Rosetta, July 1799
+- Escorted the stone up the Nile to Cairo in mid-August — the boys travel with him
 - Educational cameo: the man who actually found the Rosetta Stone was a soldier, not an archaeologist
 
 ### The savants
 
-- Scholars of Napoleon's Commission of Sciences and Arts, cataloguing everything from temples to beetles
+- Scholars of Napoleon's Commission of Sciences and Arts at the Institut d'Égypte, cataloguing everything from temples to beetles
+- Confidently predict they'll crack hieroglyphs within the year; the boys know it will take Champollion twenty-three
 - Among their collected antiquities: a small slab bearing a doodle of two boys and a dog
 
-### British agents (invented)
+### The garrison of Fort Julien
 
-- Rumoured to be plotting to steal the stone; the boys panic that history could be changed
-- The lesson of the book: their panic is needless. The stone reaches Britain in 1801 by treaty, not theft, and the past cannot be rewritten — by spies or by boys.
+- French soldiers strengthening the fort against the expected invasion; they half-adopt the boys as camp children
+- A jumpy sentry on invasion alert fires at a shape by the wall at night — the shot that grazes the dog's paw
+
+### The British agent (invented, plausible)
+
+- A lone intelligence officer ashore for Sir Sidney Smith's squadron, which really did land the Ottoman force at Aboukir and run agents along the Delta coast in 1799
+- Takes an interest in the curious stone the French are so excited about; the boys panic that history could be changed, and their attempt to expose him goes comically wrong
+- The lesson of the book: their panic is needless. One spy cannot carry off three quarters of a tonne of granodiorite, and the stone reaches Britain in 1801 by treaty, not theft. The past cannot be rewritten — by spies or by boys.

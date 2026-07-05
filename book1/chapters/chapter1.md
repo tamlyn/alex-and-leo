@@ -60,17 +60,27 @@ As they moved through the Roman exhibit, Alex lingered by the weapons and armour
 
 His brother stood in front of a glass case containing a mummy, his expression a mixture of disgust and fascination. "They pulled the brain out through the nose with a hook!"
 
-"Gross", Alex said, approaching cautiously. The wrapped figure made his skin crawl. Not because it was scary, exactly, but because it had once been someone real. Someone who had lived and breathed and maybe even had a little brother who annoyed them.
+"Gross", Alex said, approaching cautiously. The wrapped figure made his skin crawl. Not because it was scary, exactly, but because it had once been someone real. Someone who had lived and breathed and maybe even had a little brother who was soooo annoying.
 
 "It's so cool", Leo whispered reverently.
 
 They drifted through displays of canopic jars, statues of animal-headed gods, and jewellery that still sparkled after thousands of years. The Egyptian gallery was quieter than the rest of the museum, the lighting dimmer, as if encouraging visitors to whisper.
 
+In a quieter corner, a small limestone slab caught Leo's eye. Scratched into its surface, in lines as simple as a playground doodle, were two figures — one tall, one small — and beside them, unmistakably, a little dog with long ears.
+
+"Alex, look. It's us", Leo said, delighted. "That's you, that's me, and that's Bramble."
+
+"Bramble's not allowed in museums", said Alex. But it did look like them. Even the tall figure's hair stuck up at the back, just like his own.
+
+Mum caught up and peered at the label. "It's a graffito — that's a doodle, basically. From Memphis, the old capital of Egypt. Some child scratched this two thousand years ago." She smiled. "Doodlers never change."
+
+Next to the slab hung a photograph: a pyramid rising beyond palm trees, not smooth-sided like the famous ones but built in enormous steps. *The Step Pyramid at Saqqara*, said the caption, *overlooking the ruins of Memphis*. Alex liked the shape of it — six neat rectangles, each one smaller than the last. While Mum read on, he slipped out his notebook and copied it down, printing the strange word SAQQARA underneath in careful capitals.
+
 "Whoa, look at all the people around this one", Leo said, pointing toward a crowd gathered in the centre of the room.
 
 As they approached, Alex saw a large stone slab in a glass case. People were snapping photos with their phones, jostling for position.
 
-"What's the big deal?" Leo asked, sounding disappointed. "It's not even an interesting rock."
+"What's the big deal?" Leo asked, sounding disappointed. "It's just a rock. Not even an interesting rock."
 
 Alex peered at the information panel, his lips moving silently as he worked through the text. "It's the Rosetta Stone", he said. "Scientists used it to figure out how to read hieroglyphics."
 

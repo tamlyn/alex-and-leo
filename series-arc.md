@@ -97,7 +97,6 @@ Alex (10), Leo (almost 8), Bramble the cocker spaniel, Mum and Dad, the Engineer
 ## Open questions
 
 - Series title and final book titles.
-- Why does Leo speak fluent French? (A French parent would be the simplest answer — decide before Book 1's 1799 chapters.)
 - Mum and Dad's names and jobs.
 - The Engineer's name and true form.
 - Where exactly Book 5 sits geographically (launch crowd in Florida vs mission control vs a London living room).
