@@ -40,7 +40,7 @@ Leo wrinkled his nose. "Cleopatra? Like Asterix and- ow!" Leo broke off, his fac
 
 "Where did you get that?" Alex asked, eyeing the small stone in Leo's palm. It was smooth and glimmered faintly, like it had been polished by time.
 
-"I found it outside", Leo said, turning it over. "It feels like it's alive."
+"I found it", Leo said, turning it over. "It feels like it's... alive."
 
 "You and your rocks." Alex rolled his eyes. "Can we go see the Romans now?"
 
@@ -50,9 +50,31 @@ Leo darted ahead, his eyes wide with excitement. "Look at this, Alex!" he called
 
 Alex followed more slowly, his attention caught by a mosaic on the floor. The tiny coloured tiles formed patterns that had survived for nearly two thousand years. His fingers itched to sketch them in his notebook later.
 
+A school group filed past on their way out, led by a teacher holding a red folder over her head. Near the back, a boy sneezed three times, quick and squeaky, like a cat.
+
+Leo giggled. Then he stopped.
+
+The group filed past again. Same teacher, same folder. Near the back, the same boy sneezed three times, quick and squeaky, like a cat.
+
+"Alex", Leo said slowly. "That boy just happened twice."
+
+"People sneeze more than once, Leo."
+
+"Not the same sneezes. In the same order. With the same teacher." Leo stared at the doorway, but the group was gone.
+
+"It's called déjà vu", said Alex, who had read about it. "Your brain files something new in the old-memories drawer by mistake. Everyone gets it."
+
 "Can we go to the mummies next?" Leo asked, bouncing on his toes. "I want to see the brains in jars!"
 
 Their mum grimaced but consulted her map. "The Egyptian gallery is this way."
+
+On the way, Leo fished the rock out again and pressed it against his cheek.
+
+"Still warm", he said. "And we're miles from the treasure now."
+
+"It was in your pocket", Alex said. "Pockets are warm. That's not a mystery."
+
+Leo held it out. Alex touched it with one finger — and pulled it back. It was warmer than any pocket could make it. He decided not to say so.
 
 As they moved through the Roman exhibit, Alex lingered by the weapons and armour. He ran his finger along the glass, imagining the weight of a gladius in his hand, the clatter of soldiers marching across strange lands.
 
@@ -113,6 +135,8 @@ But Alex couldn't tear his eyes away from the stone. He stepped closer, pressing
 But Alex couldn't explain. The pattern was crystal clear to him now. Without thinking, he began to whisper the words. Ancient sounds fell from his lips naturally, as if he'd spoken them his whole life.
 
 "Alex?" Leo tugged at his sleeve, suddenly looking nervous. "What are you saying? You sound weird."
+
+Somewhere behind them a woman laughed, high and bright, three notes. Then she laughed again — the same three notes, exactly, like a recording rewound.
 
 The museum lights flickered.
 

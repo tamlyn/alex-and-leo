@@ -6,7 +6,7 @@ Two brothers discover by accident a system of space and time travel gates create
 
 Each exit imprints a "handle" on its host object — a hidden pattern a traveller can use to activate it. On the Rosetta Stone it is a message woven into the carved text; other objects carry it in other forms.
 
-The boys discover the first few exits by accident, but over the course of their adventures they learn through trial and error how to spot likely places and times of appearance. Leo's pocket rock — a fragment of gate material — grows warm when an exit is waking nearby, and becomes their first crude detector.
+The boys discover the first few exits by accident, but over the course of their adventures they learn through trial and error how to spot likely places and times of appearance. Leo's pocket rock — a fragment of a broken gate (see the Leo's rock thread below) — grows warm when an exit is waking nearby, and becomes their first crude detector.
 
 Although not explicitly talked about in the story, both brothers are neurodivergent: Alex is autistic and dyslexic, Leo has ADHD. This combination of special powers is what lets them detect the exits. The appearance of an exit is always preceded by glitches in reality: small time loops and the appearance of impossible things. Most people shrug these off as déjà vu or something mis-seen out of the corner of an eye, but the brothers see them for what they are. Alex decodes the hidden patterns; Leo notices the impossible things.
 
@@ -88,6 +88,10 @@ An alien whose job is to maintain the exits. First appears at the end of Book 3,
 - **The glitches escalate** book by book: déjà vu and small impossibilities in Book 1, wrong-present branching by Book 4, a full stuck loop in Book 5.
 - **The dog mystery**: a dog keeps appearing in their adventures, just like their own dog. But is it really? Book 1's paw wound proves the Egypt dog was Bramble herself — but sometimes it may be the Engineer in disguise. String the ambiguity out; a candidate reveal is that Bramble can smell the boys across time and follows them through gates.
 - **Leo's rock**: from mysterious hot pebble to understood tool — the boys' growing mastery of finding exits mirrors their growing understanding of time.
+  - **Origin**: it is a fragment of a *broken* gate. Healthy exits pop in and out of existence; they don't shed debris. The rock is therefore the first physical evidence of the network's decay, sitting in Leo's pocket from chapter 1 of book 1, long before the boys (or the reader) know the series arc exists. Book 1 never explains it — "I found it outside" is all we get. Candidate payoff: the Engineer sees the rock (book 3 or 4), recognises what it is, and goes quiet.
+  - **"It feels like it's alive"**: exits are semi-intelligent, and a fragment retains a flicker of that. Gates attach themselves to significant objects; orphaned fragments attach themselves to people who *notice*. Leo didn't find the rock — the rock found Leo. Never stated on the page: shown by the rock behaving slightly too helpfully, at most once per book.
+  - **Rule — detector, never lever**: the rock senses gates; it must never open them, choose destinations or otherwise solve problems. Cold-rock stretches are where the stories live (stranded in Memphis is the model). Its evolution into an "understood tool" means the boys learn to *read* it better, not that it gains powers.
+  - **How the sensing works**: gates are 4D objects, so (while the network is healthy) their waking schedule is already written into spacetime. The rock doesn't predict anything — it feels an intersection that was always going to happen. This fits book 1's fixed timeline exactly; as the network decays, the rock's readings can grow less reliable along with the rules of time.
 - **The boys age with the readers**, and the philosophy matures with them.
 
 ## Recurring cast
@@ -97,7 +101,7 @@ Alex (10), Leo (almost 8), Bramble the cocker spaniel, Mum and Dad, the Engineer
 ## Open questions
 
 - Series title and final book titles.
-- How do travellers understand local languages? Left unexplained in book 1 (the boys notice they're speaking Egyptian and Greek and get no answer). Any future explanation must also work at Olduvai (book 2: no writing, no shared language) and must not hand them French in 1799 — Leo's own French has to stay useful.
+- How do travellers understand local languages? Left unexplained in book 1 (the boys notice they're speaking Egyptian and Greek and get no answer). Any future explanation must also work at Olduvai (book 2: no writing, no shared language) and must not hand them French in 1799 — Leo's own French has to stay useful. Ruled out: Leo's rock as the mechanism — a pebble that teaches Egyptian but not French has no principled reason to discriminate, and translation would break the detector-never-lever rule. Current best candidate: the gates themselves imprint travellers in transit, and only with languages the *network* knows — 18th-century French was never in its library.
 - Mum and Dad's names and jobs.
 - The Engineer's name and true form.
 - Where exactly Book 5 sits geographically (launch crowd in Florida vs mission control vs a London living room).

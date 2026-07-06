@@ -11,7 +11,8 @@ Historical events follow the verified timeline in research/Napoleon_in_Egypt_179
 - The brothers visit the British Museum with their mum.
 - There's brotherly bickering and competition between them.
 - They enjoy the Roman relics, the weapons and armour and coins, but they are a bit weirded out by the Egyptian mummies.
-- While looking at a gold coin of Ptolemy V, Leo finds that the rock in his pocket has become hot.
+- While looking at a gold coin of Ptolemy V, Leo finds that the rock in his pocket has become hot. (Deliberate misdirection: the coin is not a gate object — it's the Rosetta gate waking across the gallery. The rock should stay warm as they walk *away* from the coins towards the Egyptian gallery, so an attentive reader can rule the coin out.)
+- Small glitches precede the gate's waking, escalating towards the jump: in the Roman gallery a school group "happens twice" — Leo notices, Alex explains it away as déjà vu (dramatic irony: his explanation is wrong, and the word déjà vu is planted for the series) — and seconds before the jump a woman's laugh repeats note-for-note. The division of powers is on show: Leo notices the impossible things; Alex, this early, still rationalises.
 - On a stone slab they spot an ancient carving of two boys and a small black dog. They joke that it looks like them and Bramble. (Pay-off in section 4.)
 - Beside the slab, a photograph of the Step Pyramid at Saqqara overlooking the ruins of Memphis; Alex copies it into his notebook. (Pay-off in section 2: it's how he works out where they are.)
 - At the Rosetta Stone, Alex realises he can read the inscription with perfect clarity — the meanings simply appear, unlike English writing.
@@ -36,10 +37,12 @@ Historical events follow the verified timeline in research/Napoleon_in_Egypt_179
 - The grilling cuts both ways, and this is where the truth finally lands: no phones, no airport, no England anyone has heard of — and a boy-king called Ptolemy on the throne. They haven't just crossed the sea; they've crossed two thousand years.
 - The language mystery surfaces here too: how do two foreign boys speak Egyptian — and, when Nefert tests them, Greek? Alex has no answer, and not having one frightens him. It stays an open mystery.
 - She smuggles them home as her friend Meri's cousins, in town for the festival with no room at Meri's — into the house of Ptahmose himself: the mallet man is her father. At dinner he rants about the foreign demons who cracked his stele without recognising the cousins at his table; Nefert, sharper than her father, starts to suspect. Through her the boys (and the reader) live everyday Memphis: flatbread and dates, watered beer (to their delight and imagined maternal horror), chores, sleeping on the flat roof in the heat.
-- Her father's workshop: copies of the decree being carved. Alex reads the fresh-cut signs aloud and learns from Nefert why one message needs three scripts — hieroglyphs for the gods, demotic for Egyptians, Greek for the rulers.
-- The market quarter: Leo, good with his hands and quick with people, hustles local kids at senet and trades a trinket from his pocket for street food. Nefert has to bail the boys out when a deal goes wrong.
+- At dawn Nefert confronts them — she's worked out what cracked her father's stele. Alex names the danger to her family out loud; the boys explain why they can't leave the stone. The deal: she gets them to the stele on festival day (the guards join the procession), and then they're gone.
+- A market letter-writer shows the boys people-writing; Nefert explains why one message needs three scripts — hieroglyphs for the gods and stone, demotic for everyday Egyptians, Greek for the palace and the tax men.
+- The market quarter: Leo trades his fifty-pence piece for street food and hustles local kids at senet (winnings include a pigeon). A herald cries the temple's reward for the foreign boys; Khay, a sore loser, nearly claims it, and Nefert bails them out by throwing the pigeon in his face. Leo has to abandon his winnings.
 - Through market gossip the boys piece together the decree's story: taxes remitted, rebels pardoned, a boy-king praised by priests who hold the real power.
-- Word spreads that priests are still searching for two foreign blasphemers. The boys need to get back to the stele — but the workshop is watched.
+- The stele stands shrouded and roped in the watched workshop yard; Leo's rock stays cold. Everything now hangs on festival day.
+- Night before the festival: Leo glimpses a black dog in the torchlight below — the image of Bramble, gone in a blink. (Dog thread; pays off at the festival.)
 
 ### 4. The Festival of the Apis
 

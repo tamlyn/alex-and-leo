@@ -83,6 +83,11 @@
 - Unknowingly shelters the "demons" he's sworn to see caught: Nefert passes the boys off as her friend Meri's cousins, in town for the festival, at his own table. He half-notices Alex; Pepi's marble saves them
 - The cracked stone is rejected by the priests and carted north as second-grade goods — which is how it ends up in the Nile Delta for the French to find. The boys' accident put the stone on its path to the museum.
 
+### Khay (invented)
+
+- A big market kid and sore senet loser; when the herald cries the temple's reward ("enough copper to buy a boat") he nearly turns the boys in
+- Not a villain — just a boy who wants a boat. Gets a pigeon in the face
+
 ## Egypt, 1799
 
 ### Napoleon Bonaparte
