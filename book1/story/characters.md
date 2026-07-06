@@ -8,6 +8,7 @@
 - Slow, clear and logical thinker
 - Tall for his age
 - Brave and principled
+- Practical and good with his hands, like his brother — don't write them as a brains-versus-hands pair
 - Likes drawing, magic and riddles
 - He finds reading English hard work
 - Good at sports

@@ -4,7 +4,7 @@ Alex winced as Leo's shout echoed through the vaulted hall of the British Museum
 
 "Leo!" Alex hissed, quickening his pace. "Mum said stay together!"
 
-Leo just grinned and darted around a group of school kids in matching uniforms. At nearly eight, Leo was like a human pinball—all energy and no brakes.
+Leo just grinned and pinballed through a group of school kids in matching uniforms. He was nearly eight, the museum was enormous, and he meant to see all of it at once.
 
 "Boys!" Their mum's voice carried across the hall. She juggled a museum map, her rucksack, and two water bottles, looking harried. "What did I say about running?"
 

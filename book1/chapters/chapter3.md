@@ -140,7 +140,7 @@ Across the courtyard, Nefert was looking at the boys very hard.
 
 They slept on the roof, on reed mats, under more stars than Alex had ever seen in his life. The city muttered and settled below them. Leo fell asleep the way he always did, instantly, as if someone had unplugged him, with Pepi curled against his back like a small hot loaf.
 
-Alex lay awake and lined it up, because that was what he did.
+Alex lay awake and lined it up, piece by piece.
 
 The stele was the door home. The door stood in Ptahmose's yard. And downstairs, the man who owned the yard was dreaming of handing the demons to the temple himself.
 
