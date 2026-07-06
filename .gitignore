@@ -1,0 +1,8 @@
+# Built site output
+/_site/
+
+# macOS
+.DS_Store
+
+# JetBrains IDE
+.idea/

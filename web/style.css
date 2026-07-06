@@ -1,0 +1,132 @@
+/* Reading theme for the Alex and Leo book site.
+   A single, comfortable column of text that works in light and dark. */
+
+:root {
+  --measure: 34rem;
+  --ink: #22201d;
+  --paper: #fbf8f3;
+  --muted: #6b6459;
+  --accent: #9a5b2e;
+  --rule: #e4ddd0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e7e2d8;
+    --paper: #1c1a17;
+    --muted: #9a9285;
+    --accent: #d59a63;
+    --rule: #34302a;
+  }
+}
+
+html {
+  font-size: 112.5%;
+}
+
+body {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 3rem 1.25rem 6rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Title block (from pandoc.yaml metadata) */
+#title-block-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+h1.title {
+  font-size: 2.4rem;
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
+  padding-top: 0;
+  border-top: none;
+  color: var(--ink);
+}
+
+p.author {
+  color: var(--muted);
+  font-style: italic;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Table of contents */
+nav#TOC {
+  margin: 0 auto 4rem;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+nav#TOC > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: toc;
+}
+
+nav#TOC li {
+  counter-increment: toc;
+  margin: 0.35rem 0;
+}
+
+nav#TOC li::before {
+  content: counter(toc) ".";
+  color: var(--muted);
+  margin-right: 0.6rem;
+}
+
+nav#TOC a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+nav#TOC a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* Chapters */
+h1 {
+  font-size: 1.7rem;
+  margin: 4.5rem 0 1.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+  text-align: center;
+  color: var(--accent);
+}
+
+/* First chapter needs no rule above it. */
+#title-block-header + nav#TOC + h1,
+main > h1:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+p {
+  margin: 0 0 1.15rem;
+}
+
+/* Give the opening line of each chapter a little emphasis. */
+h1 + p {
+  margin-top: 1.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 2rem auto;
+}
+
+a {
+  color: var(--accent);
+}
